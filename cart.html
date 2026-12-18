@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Конференции.РФ | Оформление заявки</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold">
+                <p><img src="media/logo.png" alt="logo" style="width: 96px; height: 96px;"></p>
+            </a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Личный кабинет</a>
+                <a class="nav-link" href="cart.html">Новая заявка</a>
+                <a class="nav-link" href="log.html">Выйти</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+        <h1>Оформление заявки</h1>
+        <form>
+            <!-- Выбор офиса -->
+            <div class="col" style="width: 22rem;">
+                <label for="myInput" class="form-label">Выбор помещения</label>
+                <div class="input-group mb-3">
+                    <input type="text" class="form-control" id="myInput" aria-label="Пример размера поля ввода"
+                        aria-describedby="inputGroup-sizing-default">
+                    <button class="btn btn-outline-light" id="clearButton"><i class="bi bi-trash3"></i></button>
+                </div>
+            </div>
+
+            <!-- Выбор даты -->
+            <div class="col" style="width: 22rem;">
+                <label for="date" class="form-label">Дата начала конференции</label>
+                <div class="grid text-center mb-3">
+                    <div class="g-col-6"> <input type="date" id="date" class="form-control" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Выбор времени -->
+            <div class="col" style="width: 22rem;">
+                <label for="time" class="form-label">Время начала конференции</label>
+                <div class="grid text-center mb-3">
+                    <div class="g-col-6"> <input type="time" id="time" class="form-control" required>
+                    </div>
+                </div>
+            </div>
+            <!-- Выбор оплаты -->
+            <div class="col" style="width: 22rem;">
+                <label for="pay" class="form-label">Выбор оплаты</label>
+                <select class="form-select mb-3" id="pay" aria-label="Выберите способ оплаты">
+                    <option selected>Выберите способ оплаты</option>
+                    <option value="1">Банковская карта</option>
+                    <option value="2">Наличными</option>
+                </select>
+            </div>
+
+            <div class="col" style="width: 22rem;">
+                <input type="checkbox" id="toggle" hidden>
+                <label for="toggle" class="mb-3 btn btn-success" style="cursor:pointer; width: 22rem;">Отправить
+                    заявку</label>
+                <div class="alert alert-success mb-3" id="msg" style="display:none;">Заявка передана администратору на
+                    согласование.</div>
+            </div>
+
+        </form>
+
+        <!-- Офисы -->
+        <div class="row" id="cardsContainer">
+            <div class="card mb-3">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="media/1.png" class="card-img-top rounded-start of-img" alt="office">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="card-title fs-3">Бизнес-центр «Зелёная Плаза»</div>
+                            <p class="card-text">Офис 220 м² за 19 000 руб./сутки</p>
+                            <p class="card-text">Озёрск, район Южный, ул. Пушкина, 125</p>
+                            <p class="card-text">Сдам светлый офис площадью 120 м² в современном бизнес-центре
+                                «Зелёная
+                                Плаза». Просторная зона ресепшн, рабочая зона, переговорная комната и места для
+                                отдыха.
+                                Панорамноеостекление, современный ремонт, удобная планировка.</p>
+                        </div>
+                        <div class="card-body">
+                            <button class="nav-link" data-text="Бизнес-центр «Зелёная Плаза»">Выбрать
+                                помещение</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="media/2.png" class="card-img-top rounded-start of-img" alt="office">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="card-title fs-3">Бизнес-центр «Киберлайф»</div>
+                            <p class="card-text">Офис 110 м² за 18 000 руб./сутки</p>
+                            <p class="card-text">Ачинск, район Высший, ул. Лермонтава, 124</p>
+                            <p class="card-text">Сдам стильный офис площадью 95 м². Кабинетная планировка,
+                                отдельная
+                                переговорная, зона отдыха и оборудованная кухня. Большие окна обеспечивают
+                                хорошее
+                                естественное освещение. Подойдёт для IT-компании, агентства или небольшой
+                                команды.
+                            </p>
+                        </div>
+                        <div class="card-body">
+                            <button class="nav-link" data-text="Бизнес-центр «Киберлайф»">Выбрать
+                                помещение</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/3.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Воут»</div>
+                        <p class="card-text">Офис 130 м² за 128 000 руб./сутки</p>
+                        <p class="card-text">Оренбург, район Предельный, ул. Мизалкова, 328</p>
+                        <p class="card-text">Сдам просторный офис 150 м² с современной мебелью и
+                            дизайнерским
+                            интерьером. Открытая рабочая зона, переговорная, кухня и зона отдыха. Высокие
+                            потолки,
+                            деревянные элементы отделки, хорошее естественное освещение.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Воут»">Выбрать помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/4.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Осознание»</div>
+                        <p class="card-text">Офис 140 м² за 183 000 руб./сутки</p>
+                        <p class="card-text">Казань, район Граничный, ул. Пушкина, 18</p>
+                        <p class="card-text">Сдам офис 110 м² в современном офисном центре. Открытая
+                            планировка,
+                            отдельные рабочие зоны, мягкая мебель и переговорная. Выполнен качественный
+                            ремонт в
+                            современном стиле. Подходит для команды до 15 человек.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Осознание»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/6.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Офисный-центр «Мирный атом»</div>
+                        <p class="card-text">Офис 150 м² за 48 000 руб./сутки</p>
+                        <p class="card-text">Владивосток, район Старый, ул. Иванова, 28</p>
+                        <p class="card-text">Сдам просторный офис площадью 180 м². Большая рабочая зона,
+                            переговорные комнаты, кухня и зона отдыха. Современный интерьер, панорамные окна
+                            и
+                            удобная планировка. Бизнес-центр расположен в деловом районе города.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Офисный-центр «Мирный атом»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/7.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Новый день»</div>
+                        <p class="card-text">Офис 160 м² за 12 000 руб./сутки</p>
+                        <p class="card-text">Омск, район Южный, ул. Лермонтава, 99</p>
+                        <p class="card-text">Сдам просторный офис 200 м² с отдельным конференц-залом.
+                            Помещение
+                            оборудовано рабочими местами, имеет несколько переговорных и зону отдыха.
+                            Современная
+                            отделка, хорошая шумоизоляция, доступ в здание 24/7.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Новый день»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/8.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Озарение»</div>
+                        <p class="card-text">Офис 170 м² за 13 000 руб./сутки</p>
+                        <p class="card-text">Челябинск, район Южный, ул. Озёрского, 111</p>
+                        <p class="card-text">Сдам уютный офис 85 м² с готовым ремонтом. Светлый интерьер,
+                            небольшая
+                            кухня, рабочая зона и переговорная. Помещение полностью готово к работе и
+                            подходит
+                            для
+                            небольшой компании или представительства.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Озарение»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/9.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Золатая Плаза»</div>
+                        <p class="card-text">Офис 180 м² за 28 000 руб./сутки</p>
+                        <p class="card-text">Воронеж, район Южный, ул. Муркина, 118</p>
+                        <p class="card-text">Сдам современное офисное пространство площадью 100 м². Круглый
+                            переговорный стол, проектор, рабочие места и отдельная зона отдыха. Офис
+                            подходит
+                            для
+                            проведения встреч, обучения и командной работы.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Золатая Плаза»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/10.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Светлый источник»</div>
+                        <p class="card-text">Офис 90 м² за 38 000 руб./сутки</p>
+                        <p class="card-text">Ачинск, район Южный, ул. Пушкина, 12</p>
+                        <p class="card-text">Сдам офис 160 м² с просторной зоной для презентаций и
+                            переговоров.
+                            В
+                            помещении выполнен современный ремонт, установлена мебель, предусмотрены рабочие
+                            места и
+                            зона ожидания. Подходит для образовательного центра или корпоративного офиса.
+                        </p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Светлый источник»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/11.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Гордость»</div>
+                        <p class="card-text">Офис 10 м² за 48 000 руб./сутки</p>
+                        <p class="card-text">Новосибирск, район Южный, ул. Новая, 8</p>
+                        <p class="card-text">Сдам светлый офис 130 м² с панорамными окнами. Пространство
+                            разделено
+                            на рабочую и переговорную зоны. Есть кухня, зона отдыха и ресепшн. Современный
+                            дизайн и
+                            удобная планировка.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Гордость»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/12.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Серебреная Плаза»</div>
+                        <p class="card-text">Офис 80 м² за 58 000 руб./сутки</p>
+                        <p class="card-text">Осмк, район Южный, ул. Уникальная, 66</p>
+                        <p class="card-text">Сдам офис 140 м² с ярким современным интерьером. Предусмотрены
+                            рабочие
+                            зоны, переговорная, кухня и комфортная зона отдыха. Много естественного света,
+                            помещение
+                            полностью готово к въезду.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Серебреная Плаза»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/13.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Эра будущего»</div>
+                        <p class="card-text">Офис 220 м² за 66 000 руб./сутки</p>
+                        <p class="card-text">Красноярск, район Южный, ул. Совершеная, 55</p>
+                        <p class="card-text">Сдам креативное офисное пространство 105 м². Открытая
+                            планировка,
+                            современные рабочие места, переговорная и зона отдыха. Интерьер выполнен в стиле
+                            современного лофта. Подойдёт для дизайнерского или рекламного агентства.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Эра будущего»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/14.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Красный расвет»</div>
+                        <p class="card-text">Офис 330 м² за 77 000 руб./сутки</p>
+                        <p class="card-text">Екатиренбург, район Северный, ул. Пушкина, 58</p>
+                        <p class="card-text">Сдам просторный офис 170 м² в современном бизнес-центре.
+                            Несколько
+                            рабочих зон, переговорная комната, кухня и зона отдыха. Помещение оборудовано
+                            всем
+                            необходимым для комфортной работы команды.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Красный расвет»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/15.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Древо идей»</div>
+                        <p class="card-text">Офис 100 м² за 99 000 руб./сутки</p>
+                        <p class="card-text">Новгород, район Восточный, ул. Пушкина, 68</p>
+                        <p class="card-text">Сдам офисное помещение 190 м² с большим конференц-залом.
+                            Пространство
+                            рассчитано на проведение встреч, презентаций и корпоративных мероприятий. Есть
+                            отдельные
+                            рабочие зоны и зона ожидания.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Древо идей»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/16.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Новый уровень»</div>
+                        <p class="card-text">Офис 160 м² за 111 000 руб./сутки</p>
+                        <p class="card-text">Москва, район Западный, ул. Пушкина, 98</p>
+                        <p class="card-text">Сдам офис 125 м² в стиле современного техно-лофта. Открытая
+                            планировка,
+                            рабочие места, переговорная и зона отдыха. Подходит для IT-компании, стартапа
+                            или
+                            технологической команды.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Новый уровень»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/17.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Красная Плаза»</div>
+                        <p class="card-text">Офис 150 м² за 11 100 руб./сутки</p>
+                        <p class="card-text">Москва, район Крайний, ул. Пушкина, 12</p>
+                        <p class="card-text">Сдам просторный офис 210 м² с высокими потолками и
+                            индустриальным
+                            дизайном. Большая рабочая зона, переговорные комнаты и кухня. Отличный вариант
+                            для
+                            крупной команды или компании, которой требуется просторное рабочее пространство.
+                        </p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Красная Плаза»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/18.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Синия Плаза»</div>
+                        <p class="card-text">Офис 140 м² за 18 700 руб./сутки</p>
+                        <p class="card-text">Москва, район Верхний, ул. Пушкина, 484</p>
+                        <p class="card-text">Сдам современный офис 115 м² с готовой мебелью. Открытая
+                            рабочая
+                            зона,
+                            отдельная переговорная, кухня и мягкая зона отдыха. Помещение полностью готово к
+                            эксплуатации.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Синия Плаза»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mb-3">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="media/5.png" class="card-img-top rounded-start of-img" alt="office">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <div class="card-title fs-3">Бизнес-центр «Сити Вью»</div>
+                        <p class="card-text">Офис 130 м² за 18 900 руб./сутки</p>
+                        <p class="card-text">Москва, район Новый, ул. Пушкина, 138</p>
+                        <p class="card-text">Сдам просторный офис 145 м² с современной планировкой. Рабочие
+                            места
+                            расположены вдоль окон, предусмотрена отдельная переговорная и зона отдыха.
+                            Панорамное
+                            остекление, современный ремонт и комфортные условия для сотрудников.</p>
+                    </div>
+                    <div class="card-body">
+                        <button class="nav-link" data-text="Бизнес-центр «Сити Вью»">Выбрать
+                            помещение</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="d-flex flex-md-equal">
+            <div class="bg-body-tertiary overflow-hidden w-75">
+                <div class="p-3" style="background-color: #28A745;">
+                    <div class="row">
+                        <div class="col" style="padding: 2rem;">
+                            <p><img src="media/logo.png" alt="logo" style="width: 256px; height: 256px;"></p>
+                            <p>Конференции.РФ</p>
+                            <p>Бронирование помещений: аудитория, коворкинг, кинозал</p>
+                        </div>
+                        <div class="col" style="padding: 2rem;">
+                            <p class="fs-4">Наше местонахождение:</p>
+                            <p>Адрес головного офиса: г. Москва, ул. Большая Ордынка, д. 15</p>
+                            <p>Телефон горячей линии: +7 (495) 123-45-67</p>
+                            <p>Если возникли вопросы или пожелания, позвоните нам. Ответим оперативно
+                                и подробно. </p>
+                        </div>
+                        <div class="col" style="padding: 2rem;">
+                            <p class="fs-4">Варианты оплаты:</p>
+                            <p>- предоплата по QR-коду</p>
+                            <p>- оплата картой МИР</p>
+                            <p>- постоплата в офисе организации</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-body-tertiary overflow-hidden w-25">
+                <div class="p-3" style="background: #28A745;">
+                    <div class="col text-center">
+                        <img src="media/soc.png" alt="soc">
+                        <p>Все права защищены</p>
+                        <p>ㅤ</p>
+                        <p>ㅤ</p>
+                        <p>ㅤ</p>
+                        <p>ㅤ</p>
+                        <p>ㅤ</p>
+                        <p>ㅤ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const input = document.getElementById('myInput');
+        const cardsContainer = document.getElementById('cardsContainer');
+        const clearButton = document.getElementById('clearButton');
+
+        cardsContainer.addEventListener('click', function (event) {
+            const button = event.target.closest('button');
+            if (!button) return;
+
+            const text = button.dataset.text;
+            input.value = text !== undefined ? text : '';
+
+            input.classList.add('border-success');
+            setTimeout(() => input.classList.remove('border-success'), 400);
+        });
+
+        clearButton.addEventListener('click', function () {
+            input.value = '';
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
